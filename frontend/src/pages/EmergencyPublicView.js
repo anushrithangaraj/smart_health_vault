@@ -249,5 +249,4 @@ const EmergencyPublicView = () => {
         </div>
     );
 };
-
 export default EmergencyPublicView;
